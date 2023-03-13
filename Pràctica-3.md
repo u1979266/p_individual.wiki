@@ -1,0 +1,5 @@
+- He fet que clicant els botons exit em vagi a l'index.html anterior i clicant options em vagi la options.html
+- He fet que es guardi el nombre de cartes que posa l'usuari a les opcions fent save
+- He afegit un temps en què l'usuari pot memoritzar les cartes abans que es girin.
+- He modificat l'score total amb el nombre de vegades que es falla per tal que vagi acord amb la dificultat
+- He modificat el temps en què l'usuari pot veure les cartes per tal que sigui més lent si està en dificultat fàcil i més ràpid si està en dificultat difícil fent servir un dictionari i havent de crear una funció matemàtica per saber quin nombre em quedaria perquè l'score estigui bé (explicat en els comentaris de sota del gamecontroller.js)
